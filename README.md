@@ -4,6 +4,14 @@ A client-side **Data Protection Impact Assessment (DPIA)** screening, risk-scori
 
 Privacy, legal, and product teams can evaluate personal data processing activities in real time, determine whether a full DPIA is mandatory, manage an interactive portfolio registry, and export audit-ready A4 PDF, JSON, and Markdown reports directly from the browser.
 
+**Also available:** [Brazilian Portuguese edition](https://github.com/profmatheuspassos/DPIA_TOOL_PT_BR).
+
+<!--
+## Screenshot
+
+![DPIA screening interface](docs/screenshots/dpia-tool-en.png)
+-->
+
 ---
 
 ## Key Features
@@ -143,3 +151,7 @@ This application runs **100% client-side** in the browser with no external backe
 ## Disclaimer
 
 This tool provides a preliminary structured screening under **Article 35 of Regulation (EU) 2016/679 (GDPR)** and **EDPB WP248 rev.01** guidelines to support corporate privacy governance. Generated assessments and recommendations do not constitute formal legal advice and should be reviewed with a qualified Data Protection Officer (DPO) or legal counsel.
+
+## License
+
+The code is available under the [MIT License](LICENSE).
